@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+
+## Models Used
+
+Logistic regression
+SVM
+Random Forest
